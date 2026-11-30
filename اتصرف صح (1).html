@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اتصرف صح — دليل الطوارئ والإسعافات الأولية</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#faf8f3;--ink:#13294b;--mut:#5b6679;--card:#fff;--line:#e4e6ea;--gray:#eef0f3;--red:#d9483b;--redbg:#fdecea;--grn:#25805a;--grnbg:#e6f4ed;--amb:#b86e00;--ambbg:#fff3dc;--r:16px;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1727;--ink:#e9eef7;--mut:#a3aec2;--card:#17233a;--line:#2a3855;--gray:#1f2d49;--redbg:#3a1f25;--grnbg:#16322a;--ambbg:#3a2e16;--red:#ff7b6e;--grn:#4cc38a;--amb:#f0b04a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1727;--ink:#e9eef7;--mut:#a3aec2;--card:#17233a;--line:#2a3855;--gray:#1f2d49;--redbg:#3a1f25;--grnbg:#16322a;--ambbg:#3a2e16;--red:#ff7b6e;--grn:#4cc38a;--amb:#f0b04a;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,"Segoe UI",sans-serif;line-height:1.8;font-size:17px;padding-bottom:84px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+.wrap{max-width:1040px;margin:auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;height:64px}
+.logo{font-weight:800;font-size:22px;display:flex;align-items:center;gap:8px}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--red);color:#fff;display:grid;place-items:center;font-style:normal;font-size:20px}
+nav{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto}
+nav a{padding:6px 12px;border-radius:10px;font-weight:600;white-space:nowrap;color:var(--mut)}
+nav a.on,nav a:hover{background:var(--gray);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 24px;border-radius:14px;border:2px solid transparent;font-weight:800;font-size:18px}
+.b-red{background:var(--red);color:#fff}.b-navy{background:var(--ink);color:var(--bg)}.b-out{border-color:var(--ink);background:transparent;color:var(--ink)}
+.hdr-cta{display:none}
+@media(min-width:820px){.hdr-cta{display:inline-flex;min-height:44px;font-size:16px}}
+@media(max-width:819px){.bar{flex-wrap:wrap;height:auto;padding:8px 0}nav{width:100%;order:3;margin:0}}
+.hero{padding:44px 0 28px;display:grid;gap:28px;align-items:center}
+@media(min-width:820px){.hero{grid-template-columns:1.2fr 1fr;padding:64px 0 40px}}
+h1{font-size:clamp(40px,8vw,68px);line-height:1.15;margin:0 0 8px;font-weight:800}
+.tag{font-size:clamp(22px,4vw,30px);font-weight:800;color:var(--red);margin:0 0 12px}
+.lead{color:var(--mut);max-width:34em;margin:0 0 22px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+h2{font-size:clamp(26px,4.5vw,36px);margin:44px 0 6px;line-height:1.3}
+.sub{color:var(--mut);margin:0 0 20px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.case{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;text-align:start;color:inherit;transition:transform .15s,border-color .15s}
+.case:hover{transform:translateY(-3px);border-color:var(--ink)}
+.ic{flex:none;width:54px;height:54px;border-radius:14px;display:grid;place-items:center;font-size:28px;background:var(--gray)}
+.case b{display:block;font-size:19px}.case span{color:var(--mut);font-size:15px;line-height:1.6}
+.num{background:var(--card);border:2px solid var(--red);border-radius:var(--r);padding:20px;text-align:center}
+.num .n{font-size:64px;font-weight:800;color:var(--red);line-height:1;direction:ltr}
+.num h3{margin:6px 0 2px;font-size:22px}.num p{color:var(--mut);margin:0 0 14px;font-size:15px}.num .btn{width:100%}
+.sec{border-radius:var(--r);padding:20px 22px;margin:16px 0;border:1px solid}
+.sec h3{margin:0 0 8px;font-size:23px}.sec ul,.sec ol{margin:0;padding-inline-start:24px}.sec li{margin:7px 0}
+.s-g{background:var(--grnbg);border-color:var(--grn)}.s-g h3{color:var(--grn)}
+.s-r{background:var(--redbg);border-color:var(--red)}.s-r h3{color:var(--red)}
+.s-a{background:var(--ambbg);border-color:var(--amb)}.s-a h3{color:var(--amb)}
+.s-c{background:var(--card);border-color:var(--ink)}
+.back{display:inline-block;margin:22px 0 0;font-weight:700;color:var(--mut)}
+.page-h{margin:10px 0 4px;font-size:clamp(28px,5vw,42px);line-height:1.3}
+.note{background:var(--gray);border-radius:12px;padding:12px 16px;font-size:15px;color:var(--mut);margin:18px 0}
+.mist{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.mist div{background:var(--card);border:1px solid var(--line);border-inline-start:5px solid var(--red);border-radius:12px;padding:14px}
+.mist b{display:block}.mist span{color:var(--mut);font-size:15px}
+.chk{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.chk label{display:flex;gap:14px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;font-weight:600;transition:.15s}
+.chk input{position:absolute;opacity:0}
+.chk .bx{flex:none;width:30px;height:30px;border-radius:9px;border:2px solid var(--mut);display:grid;place-items:center;color:transparent;font-weight:800}
+.chk input:checked+.bx{background:var(--grn);border-color:var(--grn);color:#fff}
+.chk label.done{background:var(--grnbg);border-color:var(--grn);text-decoration:line-through;color:var(--mut)}
+.chk input:focus-visible+.bx{outline:3px solid var(--amb);outline-offset:2px}
+.prog{height:16px;border-radius:99px;background:var(--gray);overflow:hidden;margin:10px 0 6px}.prog i{display:block;height:100%;background:var(--grn);width:0;transition:width .3s}
+.pick{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));margin:16px 0}
+.pick button{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 6px;font-weight:800;color:var(--ink);font-size:17px}
+.pick button span{display:block;font-size:30px}.pick button.on{border-color:var(--red);background:var(--redbg)}
+.big{font-size:80px;font-weight:800;color:var(--red);line-height:1;direction:ltr;display:block}
+footer{margin-top:60px;background:var(--ink);color:var(--bg);padding:36px 0 20px}
+footer a{display:block;opacity:.85;padding:3px 0}footer .g{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer small{display:block;margin-top:22px;opacity:.75;line-height:1.7}
+.sos{position:fixed;inset-inline-start:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--red);color:#fff;border:0;border-radius:99px;min-height:56px;padding:0 22px;font-weight:800;font-size:19px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.modal{position:fixed;inset:0;background:rgba(10,18,35,.6);z-index:50;display:none;align-items:flex-end;justify-content:center}
+.modal.open{display:flex}.sheet{background:var(--bg);width:100%;max-width:520px;border-radius:22px 22px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom,0px));display:grid;gap:10px}
+.sheet a{display:flex;align-items:center;gap:14px;background:var(--red);color:#fff;border-radius:14px;padding:12px 16px;font-weight:800;font-size:20px}
+.sheet a b{font-size:34px;direction:ltr}.sheet .x{background:var(--gray);color:var(--ink);border:0;border-radius:14px;min-height:48px;font-weight:700}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#home"><i>✚</i>اتصرف صح</a>
+<nav id="nav"><a href="#home" data-k="home">الرئيسية</a><a href="#guide" data-k="guide">دليل الطوارئ</a><a href="#firstaid" data-k="firstaid">الإسعافات الأولية</a><a href="#numbers" data-k="numbers">أرقام الطوارئ</a><a href="#prepare" data-k="prepare">جهز نفسك</a></nav>
+<a class="btn b-red hdr-cta" href="#help">محتاج مساعدة بسرعة؟</a>
+</div></header>
+<main class="wrap" id="app" tabindex="-1"></main>
+<footer><div class="wrap"><div class="g">
+<div><b style="font-size:22px">اتصرف صح</b><br>في وقت الخطر.. اعرف تعمل إيه.<br>معلوماتك ممكن تساعدك تساعد غيرك.</div>
+<div><b>روابط سريعة</b><a href="#guide">دليل الطوارئ</a><a href="#firstaid">الإسعافات الأولية</a><a href="#numbers">أرقام الطوارئ</a><a href="#prepare">جهز نفسك</a></div>
+<div><b>اتصل الآن</b><a href="tel:123">🚑 الإسعاف 123</a><a href="tel:180">🚒 المطافئ 180</a><a href="tel:122">🚔 الشرطة 122</a></div>
+</div><small>الموقع يقدم معلومات توعوية عامة، ولا يغني عن خدمات الطوارئ أو تعليمات الجهات المختصة أو التدريب الطبي المعتمد. في الحالات الطارئة، اطلب المساعدة من الجهات المختصة فورًا.</small></div></footer>
+<button class="sos" id="sos" aria-haspopup="dialog">🚨 طوارئ</button>
+<div class="modal" id="modal" role="dialog" aria-label="أرقام الطوارئ"><div class="sheet">
+<a href="tel:123"><span>🚑</span><b>123</b> الإسعاف</a><a href="tel:180"><span>🚒</span><b>180</b> المطافئ</a><a href="tel:122"><span>🚔</span><b>122</b> الشرطة</a>
+<a href="#help" style="background:var(--ink);color:var(--bg)" data-close>محتاج توجيه سريع؟ اختار موقفك</a><button class="x" data-close>إغلاق</button></div></div>
+
+<script>
+const N={amb:{n:"123",t:"الإسعاف",i:"🚑",d:"للحالات الطبية والإصابات والحوادث.",b:"اتصل بالإسعاف"},
+fire:{n:"180",t:"المطافئ – الحماية المدنية",i:"🚒",d:"للحرائق والحالات التي تتطلب تدخل الحماية المدنية.",b:"اتصل بالمطافئ"},
+pol:{n:"122",t:"الشرطة – النجدة",i:"🚔",d:"للحالات الأمنية وطلب النجدة.",b:"اتصل بالشرطة"}};
+const C={
+fire:{ic:"🔥",t:"حريق",d:"خطوات التصرف الآمن أثناء الحريق، وكيفية الإخلاء، وما يجب تجنبه.",h:"لو شوفت حريق.. اتصرف إزاي؟",num:"fire",
+see:["نار أو دخان أو رائحة حريق","إنذار حريق يعمل"],
+first:"اخرج فورًا من المكان عبر أقرب مخرج آمن، وحذّر اللي حواليك لو ده آمن.",
+dos:["ابتعد عن مصدر النار والدخان.","حذر الموجودين إذا كان ذلك آمنًا.","اطلب مساعدة الطوارئ (180) بعد ما تبقى في مكان آمن.","اتبع أقرب مخرج آمن؛ ولو فيه دخان ابقَ قريبًا من الأرض.","قبل فتح أي باب، المسه بظهر يدك: لو سخن لا تفتحه.","اتبع تعليمات فرق الإنقاذ وتجنب العودة لمكان الخطر."],
+donts:["متدخلش مكان مليان دخان أو نار.","متخاطرش بحياتك علشان تنقذ ممتلكات.","متستخدمش المصعد أثناء الحريق.","متقفش في طريق فرق الإنقاذ، ومتتجمهرش أو تصور.","متعودش للمكان بعد الإخلاء إلا بتعليمات المختصين."],
+dang:["انتشار الدخان أو النار","صعوبة في التنفس","وجود أشخاص محاصرين","عدم وجود مخرج آمن"],
+extra:{t:"لو أنت داخل المبنى",l:["ابتعد عن الخطر واتبع مخارج الطوارئ.","متستخدمش المصاعد.","متعودش بعد الإخلاء.","اتبع تعليمات الجهات المختصة."]},
+warn:"سلامتك أولًا. متحاولش تتعامل مع النار أو الدخان لو ده ممكن يعرضك للخطر.",
+avoid:"متدخلش مكان فيه دخان ولا تستخدم المصعد."},
+accident:{ic:"🚗",t:"حادث",d:"كيفية التصرف عند مشاهدة حادث، وطلب المساعدة، والحفاظ على سلامة المصابين.",h:"لو شوفت حادث.. اتصرف إزاي؟",num:"amb",
+see:["مصابون أو سيارات متضررة","خطر مستمر مثل تسريب وقود أو حركة سريعة"],
+first:"حافظ على سلامتك: ابتعد عن حركة السيارات وأي خطر في مكان الحادث.",
+steps:[["حافظ على سلامتك","ابتعد عن حركة السيارات وأي خطر موجود في مكان الحادث."],["اطلب المساعدة","اتصل بالطوارئ، وحدد موقع الحادث بدقة، ووضح طبيعة الموقف."],["افسح الطريق","متتجمعش حول الحادث، وسيب مساحة لسيارات الإسعاف والإنقاذ."],["احترم المصابين","متصورش المصابين ومتشاركش صورهم، وحافظ على خصوصيتهم وكرامتهم."],["ساعد بشكل آمن","قدم المساعدة في حدود معرفتك وقدرتك، واتبع تعليمات المختصين."]],
+dos:["حافظ على سلامتك وابتعد عن حركة السيارات.","اطلب المساعدة الطبية والجهات المختصة (123).","حدد مكان الحادث بدقة.","افسح الطريق لسيارات الإسعاف.","ساعد في حدود معرفتك وقدرتك واتبع تعليمات المختصين."],
+donts:["متقفش في منتصف الطريق.","متتجمهرش حول المصابين.","متصورش المصابين ولا تنشر صورهم.","متحركش المصاب بشكل عشوائي، خصوصًا مع احتمال إصابة الرقبة أو العمود الفقري.","متحاولش تعمل إجراءات طبية مش مدرب عليها."],
+dang:["إصابات شديدة أو نزيف","فقدان الوعي","صعوبة التنفس","خطر مستمر في مكان الحادث"],
+avoid:"متحركش المصاب بشكل عشوائي ومتتجمهرش."},
+choking:{ic:"🫁",t:"اختناق",d:"علامات الاختناق، والفرق بين البسيط والشديد، والتصرفات الأولية المناسبة.",h:"لو حد بيختنق.. اتصرف إزاي؟",num:"amb",fa:1,
+see:["الشخص ماسك رقبته أو مش قادر يتكلم","كحة ضعيفة أو صوت مكتوم، أو لون الوجه بيتغير"],
+first:"اسأل: «بتختنق؟». لو قادر يكح ويتكلم، شجعه على الكحة بقوة وراقبه.",
+dos:["اختناق بسيط (يكح بقوة): شجعه يكح، وراقبه، ومتضربوش.","اختناق شديد (مش قادر يتكلم أو يتنفس أو كحته ضعيفة): اطلب الإسعاف فورًا.","للبالغ والطفل فوق سنة: ميّله لقدام واضرب 5 ضربات قوية بين لوحي الكتف بكعب يدك.","لو ما نزلش الجسم: 5 ضغطات على البطن (يدك مقبوضة فوق السرة وتحت عظمة الصدر، ضغطة سريعة لأعلى وللداخل). بدّل بين 5 ضربات و5 ضغطات.","لو فقد الوعي: اطلب الإسعاف وابدأ الإنعاش القلبي الرئوي حسب تدريبك أو تعليمات مجيب الطوارئ."],
+donts:["متدخلش صوابعك في فمه بشكل عشوائي.","متديهوش مياه أو أكل أثناء الاختناق.","متستخدمش نفس طريقة البالغ مع الرضيع.","متتجاهلش الاختناق الشديد.","متتأخرش في طلب المساعدة."],
+dang:["عدم القدرة على الكلام أو التنفس","كحة ضعيفة أو غير فعالة","تغير لون الوجه","فقدان الوعي"],
+extra:{t:"رضيع أقل من سنة",l:["اطلب الإسعاف، وضع الرضيع على وجهه على ساعدك ورأسه أخفض من جسمه مع إسناد فكه.","اضرب 5 ضربات بكعب اليد بين لوحي الكتف.","لو ما نزلش: اقلبه على ظهره (رأسه لأسفل) واضغط 5 مرات على منتصف الصدر بإصبعين.","متستخدمش ضغطات البطن مع الرضيع.","كرر الدورة، ولو فقد الوعي ابدأ الإنعاش حسب التدريب."]},
+avoid:"متدخلش صوابعك في فمه ومتديهوش مياه."},
+bleeding:{ic:"🩸",t:"نزيف",d:"كيفية التعامل مع النزيف، وعلامات الخطورة، ومتى يجب طلب الإسعاف.",h:"لو فيه نزيف.. اتصرف إزاي؟",num:"amb",fa:1,
+see:["دم نازف من جرح","ملابس أو أرض مبللة بالدم"],
+first:"اضغط مباشرة على مكان النزيف بقطعة قماش نظيفة أو ضمادة، وبقوة.",
+dos:["تأكد أن المكان آمن، واستخدم حماية من الدم (قفازات أو كيس نظيف) إن أمكن.","اضغط مباشرة على الجرح بقماش نظيف أو ضمادة، واستمر في الضغط دون رفع اليد.","لو القماش اتشبع، ضيف طبقة فوقه ومتشيلش الأولى.","لو الجرح في طرف ومفيش كسر محتمل، ارفعه فوق مستوى القلب.","اطلب الإسعاف فورًا لو النزيف شديد، وراقب المصاب لحد وصول المساعدة."],
+donts:["متسيبش النزيف من غير ضغط مباشر.","متشيلش جسم مغروس في الجرح؛ اضغط حواليه وثبّته.","متحطش مواد غير مناسبة على الجرح.","متتأخرش في طلب الإسعاف لو النزيف شديد.","متعرضش نفسك للخطر وأنت بتساعد."],
+dang:["نزيف شديد أو مستمر","جرح عميق","دوخة أو ضعف شديد أو شحوب","فقدان الوعي"],avoid:"متشيلش أي جسم مغروس في الجرح."},
+burns:{ic:"🔥",t:"حروق",d:"الإسعافات الأولية الصحيحة للحروق، وما يجب تجنبه.",h:"لو فيه حرق.. اتصرف إزاي؟",num:"amb",fa:1,
+see:["احمرار أو ألم أو فقاعات","جلد متقشر أو متفحم"],
+first:"أبعد الشخص عن مصدر الحرق بأمان، وابدأ تبريد الحرق بمياه جارية باردة (مش ثلج).",
+dos:["برّد الحرق بمياه جارية باردة لمدة 20 دقيقة على الأقل (وفق NHS).","شيل الخواتم والساعات والملابس الضيقة من المنطقة لو مش ملتصقة بالجلد.","غطّ الحرق بعد التبريد بغطاء بلاستيكي شفاف (لفة واحدة) أو قماش نظيف غير مُوبّر.","اطلب مساعدة طبية للحروق الكبيرة أو العميقة أو عند الأطفال.","حافظ على دفء المصاب (خصوصًا الأطفال) أثناء التبريد."],
+donts:["متحطش معجون أسنان أو زيوت أو زبدة أو مواد منزلية.","متحطش ثلج مباشرة على الحرق.","متفقعش الفقاعات.","متشيلش أي مادة ملتصقة بالجلد بالقوة.","متستهونش بالحروق الشديدة."],
+dang:["حرق أكبر من كف اليد أو عميق","حرق في الوجه أو اليدين أو القدمين أو المناطق الحساسة","صعوبة تنفس بعد حريق","حرق كهربائي أو كيميائي","مصاب رضيع أو طفل أو كبير سن"],avoid:"متحطش معجون أسنان أو زبدة، ومتفقعش الفقاعات."},
+faint:{ic:"😵",t:"إغماء",d:"التصرف الصحيح عند فقدان شخص للوعي، وكيفية طلب المساعدة.",h:"لو حد أغمي عليه.. اتصرف إزاي؟",num:"amb",fa:1,
+see:["شخص وقع أو مش بيرد عليك","جلد شاحب وعرق بارد"],
+first:"تأكد إن المكان آمن، وناديه وحرك كتفه برفق: هل يستجيب؟",
+dos:["لو استجاب وبقى كويس: نيّمه وارفع رجليه، وخليه يقوم ببطء.","لو مش بيستجيب: اطلب الإسعاف، وافتح مجرى الهواء (ميل الرأس برفق ورفع الذقن) وراقب التنفس لمدة 10 ثوانٍ.","لو بيتنفس طبيعيًا: ضعه في وضع الإفاقة على جنبه، واتبع تعليمات الإسعاف.","لو لا يتنفس أو تنفسه غير طبيعي (شهقات): ابدأ ضغطات الصدر بسرعة 100–120 في الدقيقة حسب تدريبك أو تعليمات المجيب.","متسيبوش لوحده لحد وصول المساعدة."],
+donts:["متديش الشخص أكل أو شرب وهو فاقد الوعي.","متحاولش تصحيه بعنف.","متسيبوش لوحده.","متحطش أي حاجة في فمه.","متحركوش بدون داعٍ لو فيه احتمال إصابة رأس أو رقبة أو عمود فقري."],
+dang:["عدم الاستجابة","تنفس غير طبيعي","إصابة أثناء السقوط","تشنجات","ألم في الصدر","استمرار فقدان الوعي"],avoid:"متديش المصاب أكل أو شرب ومتسيبوش لوحده."},
+injury:{ic:"🆘",t:"إصابة",d:"التعامل الآمن مع الإصابات المفاجئة.",h:"لو فيه إصابة مفاجئة.. اتصرف إزاي؟",num:"amb",fa:1,
+see:["ألم أو تورم أو تشوه","صعوبة تحريك الجزء المصاب"],
+first:"تأكد إن المكان آمن، واطلب المساعدة حسب شدة الإصابة.",
+dos:["تأكد من أمان المكان.","اطلب المساعدة حسب شدة الإصابة.","خلي المصاب في وضع آمن ومريح قدر الإمكان وثبّت الجزء المصاب دون تحريكه.","راقب أي تغير في حالته (الوعي، التنفس، الألم).","اتبع تعليمات المختصين."],
+donts:["متحركش المصاب بشكل عشوائي.","متحاولش تعالج إصابة فوق خبرتك.","متستخدمش طرق غير موثقة.","متتجاهلش علامات الإصابة الخطيرة."],
+dang:["ألم شديد","إصابة في الرأس أو الرقبة","صعوبة التنفس","فقدان الوعي","نزيف شديد","تدهور الحالة"],avoid:"متحركش المصاب بشكل عشوائي."},
+evac:{ic:"🏃",t:"إخلاء ومخاطر",d:"كيفية الخروج من الأماكن الخطرة والحفاظ على سلامتك.",h:"لو لازم تخرج من مكان خطر.. اتصرف إزاي؟",num:"pol",
+see:["إنذار أو تعليمات إخلاء","تسريب غاز أو دخان أو انهيار محتمل"],
+first:"اخرج بهدوء من أقرب مخرج آمن، وسيب أغراضك.",
+dos:["اتبع لافتات مخارج الطوارئ وتعليمات المسؤولين.","ساعد الأطفال وكبار السن وذوي الإعاقة لو ده آمن.","اتجه لنقطة تجمع بعيدة عن المبنى وعن مسار سيارات الإنقاذ.","بلّغ فرق الإنقاذ لو فيه شخص ناقص أو محاصر.","لو شميت غاز: متشغلش أي مفتاح كهرباء أو ولاعة، وافتح الشبابيش واخرج."],
+donts:["متجريش ولا تزاحم.","متستخدمش المصعد.","متاخدش وقت تلم حاجاتك.","متعودش قبل إذن المختصين."],
+dang:["لا يوجد مخرج آمن","دخان أو غاز أو رائحة غير طبيعية","أشخاص محاصرون"],avoid:"متستخدمش المصعد ومتعودش لجمع أغراضك."},
+disaster:{ic:"🌊",t:"كوارث ومواقف طارئة",d:"التصرف في المواقف المفاجئة والكوارث المختلفة.",h:"لو حصلت كارثة.. اتصرف إزاي؟",num:"pol",
+see:["اهتزاز أرضي أو سيول أو انهيار أو عاصفة","تعليمات رسمية بالإخلاء"],
+first:"ابعد عن الأماكن الخطرة واحمِ نفسك، وتابع التعليمات الرسمية.",
+dos:["زلزال: انبطح، احمِ رأسك وعنقك، وتمسك بأثاث متين، وابعد عن الزجاج.","بعد الزلزال: اخرج بحذر عبر السلالم وابعد عن المباني المتضررة وأسلاك الكهرباء.","سيول: اتجه لمكان مرتفع وابعد عن مجاري المياه.","تابع نشرات الجهات الرسمية، واطمّن على المحيطين بك.","اطلب النجدة أو الإسعاف حسب الموقف."],
+donts:["متستخدمش المصعد.","متمشيش أو تسوق في مياه جارية.","متلمسش أسلاك كهرباء مكشوفة أو سقطت.","متنشرش إشاعات أو معلومات غير مؤكدة."],
+dang:["مصابون أو محاصرون","تسريب غاز أو أسلاك مكشوفة","ارتفاع مياه أو انهيار"],avoid:"متستخدمش المصعد ومتعبرش مياه جارية."}
+};
+const MIST=[["📵","متصورش المصابين","حافظ على خصوصيتهم وكرامتهم."],["👥","متتجمهرش","التجمهر ممكن يعطل المساعدة ويزيد الخطر."],["🚑","متعطلش الطريق","سيب مساحة لسيارات الإسعاف والإنقاذ."],["⚠️","متعملش حاجة فوق خبرتك","المساعدة غير الصحيحة ممكن تزود الضرر."],["🤝","متستغلش الموقف","احترم الأشخاص وممتلكاتهم وقت الأزمة."],["📰","متشاركش معلومات غير مؤكدة","متنشرش أخبار أو تفاصيل قبل التأكد منها."],["🛑","متعرضش نفسك للخطر","مساعدة الآخرين تبدأ بالحفاظ على سلامتك."]];
+const PREP=["أعرف أرقام الطوارئ.","أعرف مكان مخارج الطوارئ في الأماكن اللي بروحها.","أحتفظ بأرقام الأشخاص المهمين.","أعرف مكان أدوات الإسعافات الأولية.","أعرف مكان أقرب مخرج آمن.","أتعلم أساسيات الإسعافات الأولية من مصدر موثوق."];
+const call=k=>`<a class="btn b-red" href="tel:${N[k].n}">📞 ${N[k].b} — ${N[k].n}</a>`;
+const li=a=>a.map(x=>`<li>${x}</li>`).join("");
+const numCard=k=>{const x=N[k];return `<div class="num"><div style="font-size:34px">${x.i}</div><div class="n">${x.n}</div><h3>${x.t}</h3><p>${x.d}</p><a class="btn b-red" href="tel:${x.n}">📞 ${x.b}</a></div>`};
+const caseCard=k=>`<a class="case" href="#case-${k}"><div class="ic">${C[k].ic}</div><div><b>${C[k].t}</b><span>${C[k].d}</span></div></a>`;
+const hero=`<svg viewBox="0 0 400 300" role="img" aria-label="رسم توضيحي لدرع وصليب إسعاف" style="width:100%;max-width:420px;margin:auto;display:block"><rect x="20" y="30" width="360" height="240" rx="36" fill="var(--gray)"/><path d="M200 55l95 32v68c0 58-42 92-95 112-53-20-95-54-95-112V87z" fill="var(--ink)"/><rect x="180" y="100" width="40" height="110" rx="8" fill="#fff"/><rect x="145" y="135" width="110" height="40" rx="8" fill="var(--red)"/><rect x="180" y="135" width="40" height="40" fill="var(--red)"/><circle cx="62" cy="80" r="16" fill="var(--grn)"/><circle cx="340" cy="230" r="12" fill="var(--amb)"/><path d="M52 80l7 7 12-14" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`;
+const V={
+home:()=>`<section class="hero"><div><h1>اتصرف صح</h1><p class="tag">في وقت الخطر.. اعرف تعمل إيه.</p><p class="lead">مش كل موقف طارئ محتاج إنك تتدخل بنفسك، لكن كل موقف محتاج إنك تعرف التصرف الصح وتحافظ على سلامتك وسلامة غيرك.</p><div class="row"><a class="btn b-red" href="#guide">ابدأ دليل الطوارئ</a><a class="btn b-out" href="#numbers">أرقام الطوارئ</a><a class="btn b-navy" href="#help">محتاج مساعدة بسرعة؟</a></div></div>${hero}</section>
+<h2>إنت في موقف إيه دلوقتي؟</h2><p class="sub">اختار الموقف لتفتح لك خطواته.</p><div class="grid">${Object.keys(C).map(caseCard).join("")}</div>
+<h2>أرقام الطوارئ في مصر</h2><p class="sub">لو محتاج مساعدة، اختار الجهة المناسبة واتصل مباشرة.</p><div class="grid">${["amb","fire","pol"].map(numCard).join("")}</div>
+<h2>في وقت الطوارئ.. تجنب الأخطاء دي</h2><div class="mist">${MIST.map(m=>`<div><b>${m[0]} ${m[1]}</b><span>${m[2]}</span></div>`).join("")}</div>
+<h2>الاستعداد ممكن يفرق</h2><p class="sub">جهز نفسك قبل ما تحتاج.</p><a class="btn b-navy" href="#prepare">افتح قائمة الاستعداد</a>`,
+guide:()=>`<h1 class="page-h">دليل الطوارئ</h1><p class="sub">اختار الموقف الحالي.</p><div class="grid">${Object.keys(C).map(caseCard).join("")}</div><h2>تجنب الأخطاء دي</h2><div class="mist">${MIST.map(m=>`<div><b>${m[0]} ${m[1]}</b><span>${m[2]}</span></div>`).join("")}</div>`,
+firstaid:()=>`<h1 class="page-h">اعرف المساعدة الأولية</h1><p class="sub">معلومات مبسطة عن المواقف الشائعة.</p><div class="grid">${Object.keys(C).filter(k=>C[k].fa).map(caseCard).join("")}</div><div class="note">المعلومات الموجودة هنا للتوعية فقط، ولا تغني عن الإسعاف أو التدريب الطبي أو تعليمات المختصين.</div>`,
+numbers:()=>`<h1 class="page-h">أرقام الطوارئ في مصر</h1><p class="sub">لو محتاج مساعدة، اختار الجهة المناسبة واتصل مباشرة.</p><div class="grid">${["amb","fire","pol"].map(numCard).join("")}</div><div class="note">لما تتصل: قول مكانك بدقة (الشارع، أقرب علامة)، وإيه اللي حصل، وعدد المصابين، وماتقفلش قبل ما المجيب يقولك.</div>`,
+prepare:()=>`<h1 class="page-h">الاستعداد ممكن يفرق</h1><p class="sub">في وقت الخطر، الاستعداد البسيط ممكن يساعدك تتصرف بشكل أفضل.</p><div class="sec s-c"><b id="pt">0 من ${PREP.length} تم</b><div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i id="pb"></i></div></div><ul class="chk">${PREP.map((p,i)=>`<li><label><input type="checkbox" data-i="${i}"><span class="bx">✓</span>${p}</label></li>`).join("")}</ul><p><button class="btn b-out" id="rst" style="margin-top:16px">إعادة ضبط القائمة</button></p>`,
+help:()=>`<h1 class="page-h">محتاج مساعدة بسرعة؟</h1><p class="sub">اختار نوع الموقف، واتبع الخطوات الأساسية، واتصل بالجهة المختصة.</p><div class="pick" id="pick">${[...Object.keys(C),"other"].map(k=>k=="other"?`<button data-k="other"><span>❓</span>موقف آخر</button>`:`<button data-k="${k}"><span>${C[k].ic}</span>${C[k].t}</button>`).join("")}</div><div id="out"><div class="note">اختار الموقف من فوق لتظهر لك الخطوات.</div></div><div class="row" style="margin-top:14px">${["amb","fire","pol"].map(k=>`<a class="btn b-out" href="tel:${N[k].n}">${N[k].i} ${N[k].n}</a>`).join("")}</div>`
+};
+function helpOut(k){const c=k=="other"?{first:"ابتعد عن أي خطر، وبلّغ الجهة الأقرب: لو فيه إصابة اطلب الإسعاف، ولو الموقف أمني اطلب النجدة.",avoid:"متعرضش نفسك للخطر ومتتصرفش فوق خبرتك.",dang:["فقدان الوعي أو صعوبة التنفس","نزيف شديد","خطر مستمر حواليك"],num:"amb"}:C[k];
+return `<div class="sec s-g"><h3>1. أول خطوة تعملها</h3><p style="margin:0;font-size:19px">${c.first}</p></div><div class="sec s-r"><h3>2. أهم حاجة تتجنبها</h3><p style="margin:0;font-size:19px">${c.avoid}</p></div><div class="sec s-a"><h3>3. علامات الخطر</h3><ul>${li(c.dang)}</ul></div><div class="sec s-c" style="text-align:center"><h3>4. رقم الطوارئ المناسب</h3><span class="big">${N[c.num].n}</span><p>${N[c.num].t}</p><a class="btn b-red" style="width:100%" href="tel:${N[c.num].n}">📞 اتصل الآن</a></div><div class="sec s-c"><h3>5. حدد موقعك</h3><p style="margin:0 0 6px">جهز الكلام ده قبل ما تتصل:</p><ul><li>اسم الشارع.</li><li>أقرب علامة مميزة.</li><li>اسم المكان أو المبنى.</li><li>اتجاه الطريق إن أمكن.</li></ul></div>`}
+function caseView(k){const c=C[k];const n=N[c.num];
+const steps=c.steps?`<div class="sec s-c">${c.steps.map((s,i)=>`<p style="margin:10px 0"><b>0${i+1} — ${s[0]}</b><br><span style="color:var(--mut)">${s[1]}</span></p>`).join("")}</div>`:"";
+return `<a class="back" href="#${c.fa?'firstaid':'guide'}">→ رجوع</a><h1 class="page-h">${c.ic} ${c.h}</h1>
+${c.warn?`<div class="sec s-a"><b>${c.warn}</b></div>`:""}
+<div class="sec s-c"><h3>ماذا تلاحظ؟</h3><ul>${li(c.see)}</ul></div>
+${steps}<div class="sec s-g"><h3>🟢 اعمل كده</h3><ol>${li(c.dos)}</ol></div>
+${c.extra?`<div class="sec s-g"><h3>${c.extra.t}</h3><ol>${li(c.extra.l)}</ol></div>`:""}
+<div class="sec s-r"><h3>🔴 متعملش كده</h3><ul>${li(c.donts)}</ul></div>
+<div class="sec s-a"><h3>⚠️ إمتى الحالة تكون خطيرة؟</h3><ul>${li(c.dang)}</ul><p style="margin:8px 0 0"><b>لو ظهرت أي علامة منها، اتصل فورًا.</b></p></div>
+<div class="sec s-c"><h3>📞 اطلب المساعدة</h3><p style="margin:0 0 12px">${n.t}: ${n.d}</p>${call(c.num)}</div>
+<div class="note">المعلومات هنا للتوعية فقط، ولا تغني عن الإسعاف أو التدريب الطبي أو تعليمات المختصين.</div>`}
+const app=document.getElementById("app");
+function store(v){try{if(v===undefined){return JSON.parse(localStorage.getItem("prep")||"[]")}localStorage.setItem("prep",JSON.stringify(v))}catch(e){return []}}
+function render(){const h=(location.hash||"#home").slice(1);let k=h,html;
+if(h.startsWith("case-")&&C[h.slice(5)]){html=caseView(h.slice(5));k=C[h.slice(5)].fa?"firstaid":"guide"}else if(V[h])html=V[h]();else{html=V.home();k="home"}
+app.innerHTML=html;window.scrollTo(0,0);
+document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.dataset.k==k));
+if(h=="prepare")initPrep();if(h=="help")initHelp();
+document.title=(h=="home"?"":"")+"اتصرف صح — دليل الطوارئ والإسعافات الأولية"}
+function initPrep(){let s=store();const ins=[...app.querySelectorAll(".chk input")];
+const up=()=>{const n=ins.filter(i=>i.checked).length;ins.forEach(i=>i.closest("label").classList.toggle("done",i.checked));
+document.getElementById("pb").style.width=Math.round(n/PREP.length*100)+"%";document.getElementById("pt").textContent=n+" من "+PREP.length+" تم ("+Math.round(n/PREP.length*100)+"%)";
+document.querySelector(".prog").setAttribute("aria-valuenow",Math.round(n/PREP.length*100))};
+ins.forEach(i=>{i.checked=s.includes(+i.dataset.i);i.onchange=()=>{store(ins.filter(x=>x.checked).map(x=>+x.dataset.i));up()}});
+document.getElementById("rst").onclick=()=>{ins.forEach(i=>i.checked=false);store([]);up()};up()}
+function initHelp(){const o=document.getElementById("out");document.querySelectorAll("#pick button").forEach(b=>b.onclick=()=>{
+document.querySelectorAll("#pick button").forEach(x=>x.classList.remove("on"));b.classList.add("on");o.innerHTML=helpOut(b.dataset.k);o.scrollIntoView({behavior:"smooth",block:"start"})})}
+const m=document.getElementById("modal");
+document.getElementById("sos").onclick=()=>{m.classList.add("open")};
+m.addEventListener("click",e=>{if(e.target===m||e.target.closest("[data-close]"))m.classList.remove("open")});
+document.addEventListener("keydown",e=>{if(e.key=="Escape")m.classList.remove("open")});
+addEventListener("hashchange",render);render();
+</script>
+</body>
+</html>
